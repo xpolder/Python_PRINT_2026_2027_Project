@@ -1,0 +1,15 @@
+.venv/
+.uv-cache/
+__pycache__/
+*.pyc
+data/cache/
+data/*.jsonl
+logs/*
+!logs/collect.log
+data/*.log
+.ipynb_checkpoints/
+.mplconfig/
+.ipython/
+.DS_Store
+*.egg-info/
+analysis_tmp.py

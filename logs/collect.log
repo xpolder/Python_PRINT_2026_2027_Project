@@ -1,0 +1,312 @@
+20:39:30 INFO Старт: 5000 вакансий, area=113, period=30 дн.
+20:39:30 INFO Поиск: цель 5000 вакансий, по 200 на роль
+20:39:30 INFO GET https://hh.ru/search/vacancy?professional_role=156&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:39:31 INFO   BI-аналитик, аналитик данных        стр.  1  +100  всего в выдаче 702
+20:39:31 INFO GET https://hh.ru/search/vacancy?professional_role=156&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:39:33 INFO   BI-аналитик, аналитик данных        стр.  2  +100  всего в выдаче 702
+20:39:33 INFO GET https://hh.ru/search/vacancy?professional_role=160&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:39:35 INFO   DevOps-инженер                      стр.  1  +101  всего в выдаче 677
+20:39:35 INFO GET https://hh.ru/search/vacancy?professional_role=160&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:39:37 INFO   DevOps-инженер                      стр.  2  +100  всего в выдаче 677
+20:39:37 INFO GET https://hh.ru/search/vacancy?professional_role=10&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:39:38 INFO   Аналитик                            стр.  1  +100  всего в выдаче 1494
+20:39:38 INFO GET https://hh.ru/search/vacancy?professional_role=10&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:39:41 INFO   Аналитик                            стр.  2  +100  всего в выдаче 1494
+20:39:41 INFO GET https://hh.ru/search/vacancy?professional_role=12&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:39:43 INFO   Арт-директор, креативный директор   стр.  1  +100  всего в выдаче 100
+20:39:43 INFO   Арт-директор, креативный директор   стр.  1  +0    всего в выдаче 100
+20:39:43 INFO GET https://hh.ru/search/vacancy?professional_role=150&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:39:45 INFO   Бизнес-аналитик                     стр.  1  +100  всего в выдаче 689
+20:39:45 INFO GET https://hh.ru/search/vacancy?professional_role=150&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:39:47 INFO   Бизнес-аналитик                     стр.  2  +100  всего в выдаче 689
+20:39:47 INFO GET https://hh.ru/search/vacancy?professional_role=25&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:39:49 INFO   Гейм-дизайнер                       стр.  1  +80   всего в выдаче 80
+20:39:49 INFO   Гейм-дизайнер                       стр.  1  +0    всего в выдаче 80
+20:39:49 INFO GET https://hh.ru/search/vacancy?professional_role=165&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:39:51 INFO   Дата-сайентист                      стр.  1  +100  всего в выдаче 373
+20:39:51 INFO GET https://hh.ru/search/vacancy?professional_role=165&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:39:53 INFO   Дата-сайентист                      стр.  2  +100  всего в выдаче 373
+20:39:53 INFO GET https://hh.ru/search/vacancy?professional_role=34&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:39:55 INFO   Дизайнер, художник                  стр.  1  +103  всего в выдаче 1973
+20:39:55 INFO GET https://hh.ru/search/vacancy?professional_role=34&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:39:57 INFO   Дизайнер, художник                  стр.  2  +103  всего в выдаче 1973
+20:39:57 INFO GET https://hh.ru/search/vacancy?professional_role=36&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:39:59 INFO   Директор по информационным технолог стр.  1  +100  всего в выдаче 158
+20:39:59 INFO GET https://hh.ru/search/vacancy?professional_role=36&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:40:02 INFO   Директор по информационным технолог стр.  2  +58   всего в выдаче 158
+20:40:02 INFO   Директор по информационным технолог стр.  2  +0    всего в выдаче 158
+20:40:02 INFO GET https://hh.ru/search/vacancy?professional_role=73&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:40:05 INFO   Менеджер продукта                   стр.  1  +100  всего в выдаче 1321
+20:40:05 INFO GET https://hh.ru/search/vacancy?professional_role=73&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:40:07 INFO   Менеджер продукта                   стр.  2  +100  всего в выдаче 1321
+20:40:07 INFO GET https://hh.ru/search/vacancy?professional_role=155&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:40:09 INFO   Методолог                           стр.  1  +100  всего в выдаче 462
+20:40:09 INFO GET https://hh.ru/search/vacancy?professional_role=155&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:40:11 INFO   Методолог                           стр.  2  +100  всего в выдаче 462
+20:40:11 INFO GET https://hh.ru/search/vacancy?professional_role=96&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:40:13 INFO   Программист, разработчик            стр.  1  +102  всего в выдаче 4188
+20:40:13 INFO GET https://hh.ru/search/vacancy?professional_role=96&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:40:15 INFO   Программист, разработчик            стр.  2  +102  всего в выдаче 4188
+20:40:15 INFO GET https://hh.ru/search/vacancy?professional_role=164&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:40:17 INFO   Продуктовый аналитик                стр.  1  +100  всего в выдаче 184
+20:40:17 INFO GET https://hh.ru/search/vacancy?professional_role=164&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:40:19 INFO   Продуктовый аналитик                стр.  2  +84   всего в выдаче 184
+20:40:19 INFO   Продуктовый аналитик                стр.  2  +0    всего в выдаче 184
+20:40:19 INFO GET https://hh.ru/search/vacancy?professional_role=104&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:40:21 INFO   Руководитель группы разработки      стр.  1  +100  всего в выдаче 448
+20:40:21 INFO GET https://hh.ru/search/vacancy?professional_role=104&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:40:24 INFO   Руководитель группы разработки      стр.  2  +100  всего в выдаче 448
+20:40:24 INFO GET https://hh.ru/search/vacancy?professional_role=157&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:40:26 INFO   Руководитель отдела аналитики       стр.  1  +100  всего в выдаче 281
+20:40:26 INFO GET https://hh.ru/search/vacancy?professional_role=157&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:40:28 INFO   Руководитель отдела аналитики       стр.  2  +100  всего в выдаче 281
+20:40:28 INFO GET https://hh.ru/search/vacancy?professional_role=107&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:40:31 INFO   Руководитель проектов               стр.  1  +102  всего в выдаче 2935
+20:40:31 INFO GET https://hh.ru/search/vacancy?professional_role=107&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:40:33 INFO   Руководитель проектов               стр.  2  +100  всего в выдаче 2935
+20:40:33 INFO GET https://hh.ru/search/vacancy?professional_role=112&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:40:35 INFO   Сетевой инженер                     стр.  1  +101  всего в выдаче 496
+20:40:35 INFO GET https://hh.ru/search/vacancy?professional_role=112&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:40:37 INFO   Сетевой инженер                     стр.  2  +100  всего в выдаче 496
+20:40:37 INFO GET https://hh.ru/search/vacancy?professional_role=113&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:40:40 INFO   Системный администратор             стр.  1  +100  всего в выдаче 2404
+20:40:40 INFO GET https://hh.ru/search/vacancy?professional_role=113&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:40:42 INFO   Системный администратор             стр.  2  +100  всего в выдаче 2404
+20:40:42 INFO GET https://hh.ru/search/vacancy?professional_role=148&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:40:46 INFO   Системный аналитик                  стр.  1  +100  всего в выдаче 648
+20:40:46 INFO GET https://hh.ru/search/vacancy?professional_role=148&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:40:48 INFO   Системный аналитик                  стр.  2  +100  всего в выдаче 648
+20:40:48 INFO GET https://hh.ru/search/vacancy?professional_role=114&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:40:51 INFO   Системный инженер                   стр.  1  +100  всего в выдаче 476
+20:40:51 INFO GET https://hh.ru/search/vacancy?professional_role=114&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:40:53 INFO   Системный инженер                   стр.  2  +100  всего в выдаче 476
+20:40:53 INFO GET https://hh.ru/search/vacancy?professional_role=116&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:40:56 INFO   Специалист по информационной безопа стр.  1  +101  всего в выдаче 1861
+20:40:56 INFO GET https://hh.ru/search/vacancy?professional_role=116&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:40:58 INFO   Специалист по информационной безопа стр.  2  +100  всего в выдаче 1861
+20:40:58 INFO GET https://hh.ru/search/vacancy?professional_role=121&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:41:01 INFO   Специалист технической поддержки    стр.  1  +102  всего в выдаче 3050
+20:41:01 INFO GET https://hh.ru/search/vacancy?professional_role=121&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:41:03 INFO   Специалист технической поддержки    стр.  2  +100  всего в выдаче 3050
+20:41:03 INFO GET https://hh.ru/search/vacancy?professional_role=124&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:41:05 INFO   Тестировщик                         стр.  1  +100  всего в выдаче 676
+20:41:05 INFO GET https://hh.ru/search/vacancy?professional_role=124&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:41:07 INFO   Тестировщик                         стр.  2  +100  всего в выдаче 676
+20:41:07 INFO GET https://hh.ru/search/vacancy?professional_role=125&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:41:10 INFO   Технический директор (CTO)          стр.  1  +102  всего в выдаче 600
+20:41:10 INFO GET https://hh.ru/search/vacancy?professional_role=125&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:41:12 INFO   Технический директор (CTO)          стр.  2  +98   всего в выдаче 600
+20:41:12 INFO GET https://hh.ru/search/vacancy?professional_role=126&area=113&items_on_page=100&page=0&order_by=publication_time&search_period=30
+20:41:14 INFO   Технический писатель                стр.  1  +100  всего в выдаче 164
+20:41:14 INFO GET https://hh.ru/search/vacancy?professional_role=126&area=113&items_on_page=100&page=1&order_by=publication_time&search_period=30
+20:41:16 INFO   Технический писатель                стр.  2  +64   всего в выдаче 164
+20:41:16 INFO   Технический писатель                стр.  2  +0    всего в выдаче 164
+20:41:16 INFO GET https://hh.ru/search/vacancy?professional_role=96&area=113&items_on_page=100&page=2&order_by=publication_time&search_period=30
+20:41:18 INFO   добор Программист, разработчик  +100 -> 4803
+20:41:18 INFO GET https://hh.ru/search/vacancy?professional_role=121&area=113&items_on_page=100&page=2&order_by=publication_time&search_period=30
+20:41:21 INFO   добор Специалист технической по +100 -> 4903
+20:41:21 INFO GET https://hh.ru/search/vacancy?professional_role=107&area=113&items_on_page=100&page=2&order_by=publication_time&search_period=30
+20:41:23 INFO   добор Руководитель проектов     +97 -> 5000
+20:41:23 INFO Поиск завершён: 5000 вакансий
+20:41:23 INFO Описания: 5000 вакансий
+20:42:09 INFO   описания 25/5000 (0%), осталось ~152 мин | https://hh.ru/vacancy/138488438
+20:42:57 INFO   описания 50/5000 (1%), осталось ~154 мин | https://hh.ru/vacancy/140207043
+20:43:42 INFO   описания 75/5000 (2%), осталось ~152 мин | https://hh.ru/vacancy/135424282
+20:44:27 INFO   описания 100/5000 (2%), осталось ~150 мин | https://hh.ru/vacancy/139935615
+20:45:12 INFO   описания 125/5000 (2%), осталось ~149 мин | https://hh.ru/vacancy/139410622
+20:45:58 INFO   описания 150/5000 (3%), осталось ~148 мин | https://hh.ru/vacancy/140163987
+20:46:44 INFO   описания 175/5000 (4%), осталось ~147 мин | https://hh.ru/vacancy/140140282
+20:47:28 INFO   описания 200/5000 (4%), осталось ~146 мин | https://hh.ru/vacancy/140109948
+20:48:16 INFO   описания 225/5000 (4%), осталось ~146 мин | https://hh.ru/vacancy/139988817
+20:49:01 INFO   описания 250/5000 (5%), осталось ~145 мин | https://hh.ru/vacancy/139461897
+20:49:46 INFO   описания 275/5000 (6%), осталось ~144 мин | https://hh.ru/vacancy/140196149
+20:50:29 INFO   описания 300/5000 (6%), осталось ~143 мин | https://hh.ru/vacancy/139589814
+20:51:14 INFO   описания 325/5000 (6%), осталось ~142 мин | https://hh.ru/vacancy/132524202
+20:51:59 INFO   описания 350/5000 (7%), осталось ~141 мин | https://hh.ru/vacancy/140130997
+20:52:47 INFO   описания 375/5000 (8%), осталось ~141 мин | https://hh.ru/vacancy/140114178
+20:53:35 INFO   описания 400/5000 (8%), осталось ~140 мин | https://hh.ru/vacancy/140086066
+20:54:18 INFO   описания 425/5000 (8%), осталось ~139 мин | https://hh.ru/vacancy/140232846
+20:55:03 INFO   описания 450/5000 (9%), осталось ~138 мин | https://hh.ru/vacancy/138974561
+20:55:48 INFO   описания 475/5000 (10%), осталось ~137 мин | https://hh.ru/vacancy/137147454
+20:56:33 INFO   описания 500/5000 (10%), осталось ~136 мин | https://hh.ru/vacancy/139527363
+20:57:20 INFO   описания 525/5000 (10%), осталось ~136 мин | https://hh.ru/vacancy/140203994
+20:58:07 INFO   описания 550/5000 (11%), осталось ~135 мин | https://hh.ru/vacancy/139457974
+20:58:53 INFO   описания 575/5000 (12%), осталось ~135 мин | https://hh.ru/vacancy/140193419
+20:59:38 INFO   описания 600/5000 (12%), осталось ~134 мин | https://hh.ru/vacancy/139804052
+21:00:23 INFO   описания 625/5000 (12%), осталось ~133 мин | https://hh.ru/vacancy/139600266
+21:01:06 INFO   описания 650/5000 (13%), осталось ~132 мин | https://hh.ru/vacancy/139817490
+21:01:49 INFO   описания 675/5000 (14%), осталось ~131 мин | https://hh.ru/vacancy/137746875
+21:02:35 INFO   описания 700/5000 (14%), осталось ~130 мин | https://hh.ru/vacancy/139259631
+21:03:20 INFO   описания 725/5000 (14%), осталось ~129 мин | https://hh.ru/vacancy/139289832
+21:04:06 INFO   описания 750/5000 (15%), осталось ~129 мин | https://hh.ru/vacancy/140203562
+21:04:53 INFO   описания 775/5000 (16%), осталось ~128 мин | https://hh.ru/vacancy/139281667
+21:05:37 INFO   описания 800/5000 (16%), осталось ~127 мин | https://hh.ru/vacancy/139774928
+21:06:21 INFO   описания 825/5000 (16%), осталось ~126 мин | https://hh.ru/vacancy/139559414
+21:07:06 INFO   описания 850/5000 (17%), осталось ~126 мин | https://hh.ru/vacancy/138290491
+21:07:50 INFO   описания 875/5000 (18%), осталось ~125 мин | https://hh.ru/vacancy/140125898
+21:08:34 INFO   описания 900/5000 (18%), осталось ~124 мин | https://hh.ru/vacancy/140085143
+21:09:19 INFO   описания 925/5000 (18%), осталось ~123 мин | https://hh.ru/vacancy/139007215
+21:10:02 INFO   описания 950/5000 (19%), осталось ~122 мин | https://hh.ru/vacancy/139825250
+21:10:44 INFO   описания 975/5000 (20%), осталось ~121 мин | https://hh.ru/vacancy/139329113
+21:11:28 INFO   описания 1000/5000 (20%), осталось ~120 мин | https://hh.ru/vacancy/139305696
+21:12:14 INFO   описания 1025/5000 (20%), осталось ~120 мин | https://hh.ru/vacancy/138219734
+21:13:02 INFO   описания 1050/5000 (21%), осталось ~119 мин | https://hh.ru/vacancy/140151338
+21:13:46 INFO   описания 1075/5000 (22%), осталось ~118 мин | https://hh.ru/vacancy/140089951
+21:14:31 INFO   описания 1100/5000 (22%), осталось ~117 мин | https://hh.ru/vacancy/140027263
+21:15:16 INFO   описания 1125/5000 (22%), осталось ~117 мин | https://hh.ru/vacancy/139984821
+21:16:00 INFO   описания 1150/5000 (23%), осталось ~116 мин | https://hh.ru/vacancy/139910970
+21:16:46 INFO   описания 1175/5000 (24%), осталось ~115 мин | https://hh.ru/vacancy/139851397
+21:17:30 INFO   описания 1200/5000 (24%), осталось ~114 мин | https://hh.ru/vacancy/139547456
+21:18:15 INFO   описания 1225/5000 (24%), осталось ~114 мин | https://hh.ru/vacancy/139858079
+21:18:59 INFO   описания 1250/5000 (25%), осталось ~113 мин | https://hh.ru/vacancy/140230507
+21:19:43 INFO   описания 1275/5000 (26%), осталось ~112 мин | https://hh.ru/vacancy/140221538
+21:20:29 INFO   описания 1300/5000 (26%), осталось ~111 мин | https://hh.ru/vacancy/140211878
+21:21:13 INFO   описания 1325/5000 (26%), осталось ~110 мин | https://hh.ru/vacancy/138062776
+21:21:57 INFO   описания 1350/5000 (27%), осталось ~110 мин | https://hh.ru/vacancy/139523031
+21:22:42 INFO   описания 1375/5000 (28%), осталось ~109 мин | https://hh.ru/vacancy/139364518
+21:23:25 INFO   описания 1400/5000 (28%), осталось ~108 мин | https://hh.ru/vacancy/140221571
+21:24:10 INFO   описания 1425/5000 (28%), осталось ~107 мин | https://hh.ru/vacancy/140159699
+21:24:55 INFO   описания 1450/5000 (29%), осталось ~107 мин | https://hh.ru/vacancy/140020742
+21:25:39 INFO   описания 1475/5000 (30%), осталось ~106 мин | https://hh.ru/vacancy/139847307
+21:26:23 INFO   описания 1500/5000 (30%), осталось ~105 мин | https://hh.ru/vacancy/139683779
+21:27:06 INFO   описания 1525/5000 (30%), осталось ~104 мин | https://hh.ru/vacancy/139485663
+21:27:50 INFO   описания 1550/5000 (31%), осталось ~103 мин | https://hh.ru/vacancy/138981329
+21:28:35 INFO   описания 1575/5000 (32%), осталось ~103 мин | https://hh.ru/vacancy/140232269
+21:29:21 INFO   описания 1600/5000 (32%), осталось ~102 мин | https://hh.ru/vacancy/139535897
+21:30:05 INFO   описания 1625/5000 (32%), осталось ~101 мин | https://hh.ru/vacancy/139465790
+21:30:50 INFO   описания 1650/5000 (33%), осталось ~100 мин | https://hh.ru/vacancy/139459286
+21:31:32 INFO   описания 1675/5000 (34%), осталось ~100 мин | https://hh.ru/vacancy/139455517
+21:32:17 INFO   описания 1700/5000 (34%), осталось ~99 мин | https://hh.ru/vacancy/140191195
+21:32:59 INFO   описания 1725/5000 (34%), осталось ~98 мин | https://hh.ru/vacancy/139806377
+21:33:44 INFO   описания 1750/5000 (35%), осталось ~97 мин | https://hh.ru/vacancy/139546466
+21:34:29 INFO   описания 1775/5000 (36%), осталось ~96 мин | https://hh.ru/vacancy/127627887
+21:35:12 INFO   описания 1800/5000 (36%), осталось ~96 мин | https://hh.ru/vacancy/140197795
+21:35:56 INFO   описания 1825/5000 (36%), осталось ~95 мин | https://hh.ru/vacancy/139748828
+21:36:40 INFO   описания 1850/5000 (37%), осталось ~94 мин | https://hh.ru/vacancy/135772547
+21:37:25 INFO   описания 1875/5000 (38%), осталось ~93 мин | https://hh.ru/vacancy/140105221
+21:38:11 INFO   описания 1900/5000 (38%), осталось ~93 мин | https://hh.ru/vacancy/137768425
+21:38:55 INFO   описания 1925/5000 (38%), осталось ~92 мин | https://hh.ru/vacancy/139968336
+21:39:40 INFO   описания 1950/5000 (39%), осталось ~91 мин | https://hh.ru/vacancy/134485685
+21:40:24 INFO   описания 1975/5000 (40%), осталось ~90 мин | https://hh.ru/vacancy/140234641
+21:41:07 INFO   описания 2000/5000 (40%), осталось ~90 мин | https://hh.ru/vacancy/130344903
+21:41:50 INFO   описания 2025/5000 (40%), осталось ~89 мин | https://hh.ru/vacancy/140232017
+21:42:35 INFO   описания 2050/5000 (41%), осталось ~88 мин | https://hh.ru/vacancy/140229154
+21:43:19 INFO   описания 2075/5000 (42%), осталось ~87 мин | https://hh.ru/vacancy/137319302
+21:44:04 INFO   описания 2100/5000 (42%), осталось ~87 мин | https://hh.ru/vacancy/140155692
+21:44:48 INFO   описания 2125/5000 (42%), осталось ~86 мин | https://hh.ru/vacancy/136008992
+21:45:32 INFO   описания 2150/5000 (43%), осталось ~85 мин | https://hh.ru/vacancy/140049919
+21:46:15 INFO   описания 2175/5000 (44%), осталось ~84 мин | https://hh.ru/vacancy/137444932
+21:47:01 INFO   описания 2200/5000 (44%), осталось ~84 мин | https://hh.ru/vacancy/140061452
+21:47:46 INFO   описания 2225/5000 (44%), осталось ~83 мин | https://hh.ru/vacancy/137212172
+21:48:31 INFO   описания 2250/5000 (45%), осталось ~82 мин | https://hh.ru/vacancy/136993047
+21:49:15 INFO   описания 2275/5000 (46%), осталось ~81 мин | https://hh.ru/vacancy/138680209
+21:50:02 INFO   описания 2300/5000 (46%), осталось ~81 мин | https://hh.ru/vacancy/138188596
+21:50:48 INFO   описания 2325/5000 (46%), осталось ~80 мин | https://hh.ru/vacancy/139329183
+21:51:32 INFO   описания 2350/5000 (47%), осталось ~79 мин | https://hh.ru/vacancy/140156867
+21:52:17 INFO   описания 2375/5000 (48%), осталось ~78 мин | https://hh.ru/vacancy/139246376
+21:53:02 INFO   описания 2400/5000 (48%), осталось ~78 мин | https://hh.ru/vacancy/130451686
+21:53:46 INFO   описания 2425/5000 (48%), осталось ~77 мин | https://hh.ru/vacancy/138092376
+21:54:33 INFO   описания 2450/5000 (49%), осталось ~76 мин | https://hh.ru/vacancy/138232195
+21:55:19 INFO   описания 2475/5000 (50%), осталось ~75 мин | https://hh.ru/vacancy/139278192
+21:56:02 INFO   описания 2500/5000 (50%), осталось ~75 мин | https://hh.ru/vacancy/139966859
+21:56:47 INFO   описания 2525/5000 (50%), осталось ~74 мин | https://hh.ru/vacancy/139900855
+21:57:31 INFO   описания 2550/5000 (51%), осталось ~73 мин | https://hh.ru/vacancy/140211296
+21:58:16 INFO   описания 2575/5000 (52%), осталось ~72 мин | https://hh.ru/vacancy/136602250
+21:59:00 INFO   описания 2600/5000 (52%), осталось ~72 мин | https://hh.ru/vacancy/140115368
+21:59:43 INFO   описания 2625/5000 (52%), осталось ~71 мин | https://hh.ru/vacancy/140069299
+22:00:29 INFO   описания 2650/5000 (53%), осталось ~70 мин | https://hh.ru/vacancy/138276993
+22:01:13 INFO   описания 2675/5000 (54%), осталось ~69 мин | https://hh.ru/vacancy/139874380
+22:02:01 INFO   описания 2700/5000 (54%), осталось ~69 мин | https://hh.ru/vacancy/139789295
+22:02:46 INFO   описания 2725/5000 (54%), осталось ~68 мин | https://hh.ru/vacancy/139694818
+22:03:31 INFO   описания 2750/5000 (55%), осталось ~67 мин | https://hh.ru/vacancy/139691634
+22:04:16 INFO   описания 2775/5000 (56%), осталось ~66 мин | https://hh.ru/vacancy/133040155
+22:04:59 INFO   описания 2800/5000 (56%), осталось ~66 мин | https://hh.ru/vacancy/140231167
+22:05:45 INFO   описания 2825/5000 (56%), осталось ~65 мин | https://hh.ru/vacancy/140159505
+22:06:31 INFO   описания 2850/5000 (57%), осталось ~64 мин | https://hh.ru/vacancy/140228262
+22:07:16 INFO   описания 2875/5000 (58%), осталось ~63 мин | https://hh.ru/vacancy/140222776
+22:08:00 INFO   описания 2900/5000 (58%), осталось ~63 мин | https://hh.ru/vacancy/140217314
+22:08:44 INFO   описания 2925/5000 (58%), осталось ~62 мин | https://hh.ru/vacancy/140212190
+22:09:30 INFO   описания 2950/5000 (59%), осталось ~61 мин | https://hh.ru/vacancy/138027042
+22:10:14 INFO   описания 2975/5000 (60%), осталось ~60 мин | https://hh.ru/vacancy/139460379
+22:10:57 INFO   описания 3000/5000 (60%), осталось ~60 мин | https://hh.ru/vacancy/139930541
+22:11:41 INFO   описания 3025/5000 (60%), осталось ~59 мин | https://hh.ru/vacancy/139736624
+22:12:23 INFO   описания 3050/5000 (61%), осталось ~58 мин | https://hh.ru/vacancy/140146481
+22:13:09 INFO   описания 3075/5000 (62%), осталось ~57 мин | https://hh.ru/vacancy/139850247
+22:13:54 INFO   описания 3100/5000 (62%), осталось ~57 мин | https://hh.ru/vacancy/140071142
+22:14:39 INFO   описания 3125/5000 (62%), осталось ~56 мин | https://hh.ru/vacancy/140014773
+22:15:26 INFO   описания 3150/5000 (63%), осталось ~55 мин | https://hh.ru/vacancy/140234841
+22:16:10 INFO   описания 3175/5000 (64%), осталось ~54 мин | https://hh.ru/vacancy/140231736
+22:16:52 INFO   описания 3200/5000 (64%), осталось ~54 мин | https://hh.ru/vacancy/140227900
+22:17:37 INFO   описания 3225/5000 (64%), осталось ~53 мин | https://hh.ru/vacancy/140218441
+22:18:21 INFO   описания 3250/5000 (65%), осталось ~52 мин | https://hh.ru/vacancy/137877020
+22:19:05 INFO   описания 3275/5000 (66%), осталось ~51 мин | https://hh.ru/vacancy/136297458
+22:19:50 INFO   описания 3300/5000 (66%), осталось ~51 мин | https://hh.ru/vacancy/139463006
+22:20:35 INFO   описания 3325/5000 (66%), осталось ~50 мин | https://hh.ru/vacancy/140011247
+22:21:21 INFO   описания 3350/5000 (67%), осталось ~49 мин | https://hh.ru/vacancy/139852774
+22:22:04 INFO   описания 3375/5000 (68%), осталось ~48 мин | https://hh.ru/vacancy/139648847
+22:22:47 INFO   описания 3400/5000 (68%), осталось ~48 мин | https://hh.ru/vacancy/139511832
+22:23:31 INFO   описания 3425/5000 (68%), осталось ~47 мин | https://hh.ru/vacancy/130452969
+22:24:14 INFO   описания 3450/5000 (69%), осталось ~46 мин | https://hh.ru/vacancy/140160871
+22:24:58 INFO   описания 3475/5000 (70%), осталось ~45 мин | https://hh.ru/vacancy/140130286
+22:25:42 INFO   описания 3500/5000 (70%), осталось ~45 мин | https://hh.ru/vacancy/140108860
+22:26:25 INFO   описания 3525/5000 (70%), осталось ~44 мин | https://hh.ru/vacancy/140073855
+22:27:09 INFO   описания 3550/5000 (71%), осталось ~43 мин | https://hh.ru/vacancy/139800062
+22:27:52 INFO   описания 3575/5000 (72%), осталось ~42 мин | https://hh.ru/vacancy/139754436
+22:28:36 INFO   описания 3600/5000 (72%), осталось ~42 мин | https://hh.ru/vacancy/140120891
+22:29:21 INFO   описания 3625/5000 (72%), осталось ~41 мин | https://hh.ru/vacancy/139526741
+22:30:07 INFO   описания 3650/5000 (73%), осталось ~40 мин | https://hh.ru/vacancy/140129235
+22:30:55 INFO   описания 3675/5000 (74%), осталось ~39 мин | https://hh.ru/vacancy/136606907
+22:31:40 INFO   описания 3700/5000 (74%), осталось ~39 мин | https://hh.ru/vacancy/140015918
+22:32:27 INFO   описания 3725/5000 (74%), осталось ~38 мин | https://hh.ru/vacancy/139973853
+22:33:11 INFO   описания 3750/5000 (75%), осталось ~37 мин | https://hh.ru/vacancy/138848830
+22:33:53 INFO   описания 3775/5000 (76%), осталось ~37 мин | https://hh.ru/vacancy/138543629
+22:34:37 INFO   описания 3800/5000 (76%), осталось ~36 мин | https://hh.ru/vacancy/139657597
+22:35:20 INFO   описания 3825/5000 (76%), осталось ~35 мин | https://hh.ru/vacancy/138310976
+22:36:04 INFO   описания 3850/5000 (77%), осталось ~34 мин | https://hh.ru/vacancy/139082732
+22:36:48 INFO   описания 3875/5000 (78%), осталось ~34 мин | https://hh.ru/vacancy/139325333
+22:37:33 INFO   описания 3900/5000 (78%), осталось ~33 мин | https://hh.ru/vacancy/140198994
+22:38:15 INFO   описания 3925/5000 (78%), осталось ~32 мин | https://hh.ru/vacancy/140194342
+22:39:00 INFO   описания 3950/5000 (79%), осталось ~31 мин | https://hh.ru/vacancy/139547274
+22:39:45 INFO   описания 3975/5000 (80%), осталось ~31 мин | https://hh.ru/vacancy/139483898
+22:40:32 INFO   описания 4000/5000 (80%), осталось ~30 мин | https://hh.ru/vacancy/140126002
+22:41:15 INFO   описания 4025/5000 (80%), осталось ~29 мин | https://hh.ru/vacancy/139536874
+22:41:59 INFO   описания 4050/5000 (81%), осталось ~28 мин | https://hh.ru/vacancy/139847640
+22:42:42 INFO   описания 4075/5000 (82%), осталось ~28 мин | https://hh.ru/vacancy/140210482
+22:43:27 INFO   описания 4100/5000 (82%), осталось ~27 мин | https://hh.ru/vacancy/140208074
+22:44:12 INFO   описания 4125/5000 (82%), осталось ~26 мин | https://hh.ru/vacancy/139455941
+22:44:59 INFO   описания 4150/5000 (83%), осталось ~25 мин | https://hh.ru/vacancy/140234775
+22:45:45 INFO   описания 4175/5000 (84%), осталось ~25 мин | https://hh.ru/vacancy/139311196
+22:46:30 INFO   описания 4200/5000 (84%), осталось ~24 мин | https://hh.ru/vacancy/140197812
+22:47:16 INFO   описания 4225/5000 (84%), осталось ~23 мин | https://hh.ru/vacancy/139418066
+22:48:00 INFO   описания 4250/5000 (85%), осталось ~22 мин | https://hh.ru/vacancy/133942754
+22:48:45 INFO   описания 4275/5000 (86%), осталось ~22 мин | https://hh.ru/vacancy/140142759
+22:49:29 INFO   описания 4300/5000 (86%), осталось ~21 мин | https://hh.ru/vacancy/138759162
+22:50:14 INFO   описания 4325/5000 (86%), осталось ~20 мин | https://hh.ru/vacancy/140062828
+22:51:00 INFO   описания 4350/5000 (87%), осталось ~19 мин | https://hh.ru/vacancy/139154786
+22:51:49 INFO   описания 4375/5000 (88%), осталось ~19 мин | https://hh.ru/vacancy/138907464
+22:52:36 INFO   описания 4400/5000 (88%), осталось ~18 мин | https://hh.ru/vacancy/139640441
+22:53:23 INFO   описания 4425/5000 (88%), осталось ~17 мин | https://hh.ru/vacancy/139974774
+22:54:06 INFO   описания 4450/5000 (89%), осталось ~16 мин | https://hh.ru/vacancy/139343013
+22:54:50 INFO   описания 4475/5000 (90%), осталось ~16 мин | https://hh.ru/vacancy/140144216
+22:55:33 INFO   описания 4500/5000 (90%), осталось ~15 мин | https://hh.ru/vacancy/140114469
+22:56:15 INFO   описания 4525/5000 (90%), осталось ~14 мин | https://hh.ru/vacancy/139216582
+22:57:02 INFO   описания 4550/5000 (91%), осталось ~13 мин | https://hh.ru/vacancy/139309741
+22:57:48 INFO   описания 4575/5000 (92%), осталось ~13 мин | https://hh.ru/vacancy/140154027
+22:58:33 INFO   описания 4600/5000 (92%), осталось ~12 мин | https://hh.ru/vacancy/139945804
+22:59:19 INFO   описания 4625/5000 (92%), осталось ~11 мин | https://hh.ru/vacancy/138928388
+23:00:04 INFO   описания 4650/5000 (93%), осталось ~10 мин | https://hh.ru/vacancy/139630368
+23:00:51 INFO   описания 4675/5000 (94%), осталось ~10 мин | https://hh.ru/vacancy/139459102
+23:01:35 INFO   описания 4700/5000 (94%), осталось ~9 мин | https://hh.ru/vacancy/139266128
+23:02:19 INFO   описания 4725/5000 (94%), осталось ~8 мин | https://hh.ru/vacancy/136229711
+23:03:03 INFO   описания 4750/5000 (95%), осталось ~7 мин | https://hh.ru/vacancy/139440962
+23:03:48 INFO   описания 4775/5000 (96%), осталось ~7 мин | https://hh.ru/vacancy/140206994
+23:04:30 INFO   описания 4800/5000 (96%), осталось ~6 мин | https://hh.ru/vacancy/140149073
+23:05:15 INFO   описания 4825/5000 (96%), осталось ~5 мин | https://hh.ru/vacancy/139298504
+23:05:59 INFO   описания 4850/5000 (97%), осталось ~4 мин | https://hh.ru/vacancy/139955965
+23:06:45 INFO   описания 4875/5000 (98%), осталось ~4 мин | https://hh.ru/vacancy/140198650
+23:07:29 INFO   описания 4900/5000 (98%), осталось ~3 мин | https://hh.ru/vacancy/137699022
+23:08:16 INFO   описания 4925/5000 (98%), осталось ~2 мин | https://hh.ru/vacancy/140208293
+23:09:00 INFO   описания 4950/5000 (99%), осталось ~1 мин | https://hh.ru/vacancy/140205165
+23:09:45 INFO   описания 4975/5000 (100%), осталось ~1 мин | https://hh.ru/vacancy/137901147
+23:10:29 INFO   описания 5000/5000 (100%), осталось ~0 мин | https://hh.ru/vacancy/139298929
+23:10:30 INFO CSV: /Users/xpolder/Desktop/Егор/vs_projects/hh_salary_research/data/vacancies.csv | строк 5000 | с зарплатой 1902 (38%)
