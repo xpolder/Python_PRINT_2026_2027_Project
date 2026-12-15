@@ -38,11 +38,8 @@ hh.ru разбирается через HTML-страницы поиска и в
 
 ```bash
 uv sync
-uv pip install seaborn
 uv run --with jupyterlab jupyter lab
 ```
-
-Ноутбук импортирует `seaborn`, хотя эта библиотека пока не указана в `pyproject.toml`; установите её в окружение после `uv sync`. В VS Code откройте ноутбук и выберите Python-интерпретатор из `.venv`.
 
 Запуск или продолжение сбора:
 
